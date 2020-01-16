@@ -1,0 +1,23 @@
+### Loggin Utility Library of Anar Framework
+
+#### Usage Guide
+
+```
+		<dependency>
+	               <groupId>af.gov.anar.lib.logger</groupId>
+	                <artifactId>anar-lib-logger</artifactId>
+                        <version>${project.version}</version>
+		</dependency>
+
+```
+
+#### Features
+
+- Console Log Appender
+- File Log Appender
+- File Rolling Appender 
+- Logging Utility Functions
+- Session Logging 
+- Logging Factory 
+- Different Logging Level
+- Logging File Parser
